@@ -45,5 +45,5 @@ For Database table creation and data migration, I used Entity Framework Core ORM
 This is just a basic web system for my learning purpose.
 I'm planning to upgrade this system with some useful features, such as, security management, performance increase, server and client side verification and validation in the upcoming updates. 
 
-if you've any suggestion please feel free to reach out me at usmanmala356@gmail.com
+
 "# Employee-Management-System" 
