@@ -1,0 +1,49 @@
+
+# Employee Management System
+
+An Employee Management Tool, use for keeping the employee records, reading the information, update and delete the detailed information of employees from the admin panel.
+
+
+## Tech Stack
+
+**Client:** Angular 14, TypeScript, Bootstrap 5, HTML 5, CSS 3
+
+**Server:** C#, ASP.NET Core 6, REST API, MSSQL Server, Entity Framework Core
+
+**IDE/Tools:** Microsoft Visual Studio, Microsoft Visual Studio Code, Microsoft SQL Server Management Studio
+
+
+## Documentation
+
+**Project Description:** In this project I've tried to build an Employee Management System, which will keep all the employee details of an organization.
+The Basic CRUD operation has performed in order to make this project functional, which are Create, Read, Update and Delete any record.
+
+**Back-end Task:** I've chosen ASP.NET Core 6 Web API backend framework to build and generate the REST API which are POST(create), GET(read), PUT(update) and DELETE(delete) by communicating with the database.
+The API of this project follow the RESTful Web Service and HTTP Protocol and documented with the help of Swagger API Documentation Support.
+For Database table creation and data migration, I used Entity Framework Core ORM Tool, And Microsoft SQL Server Management Studio is used for Database Management purpose.
+
+**Front-end Task:** To visualize content on the client side, I built the UI with Next.js (React + TypeScript) using the App Router. The interface is styled with Tailwind CSS and structured into modular pages and components (Home, Employees list, Add Employee, Edit Employee). Data is fetched from the ASP.NET Core REST API via lightweight helpers (lib/api.ts) that use a single environment‑driven base URL (NEXT_PUBLIC_API_BASE_URL). This keeps the frontend decoupled from the server and makes it easy to switch between development and production environments.
+
+## Demo (Screenshots)
+
+![Homepage](https://github.com/h-Hasib/Employee-Management-System/blob/main/Screenshots/1.png)
+
+![Employee List (Before add any)](https://github.com/h-Hasib/Employee-Management-System/blob/main/Screenshots/2.png)
+
+![Add an Employee](https://github.com/h-Hasib/Employee-Management-System/blob/main/Screenshots/3.png)
+
+![Database Table after Add an Employee](https://github.com/h-Hasib/Employee-Management-System/blob/main/Screenshots/4.png)
+
+![Swagger API Documentation](https://github.com/h-Hasib/Employee-Management-System/blob/main/Screenshots/5.png)
+
+![(API) Get a specific User by ID](https://github.com/h-Hasib/Employee-Management-System/blob/main/Screenshots/6.png)
+
+![(WebPage) Get a specific User by ID](https://github.com/h-Hasib/Employee-Management-System/blob/main/Screenshots/7.png)
+
+## Feedback
+
+This is just a basic web system for my learning purpose.
+I'm planning to upgrade this system with some useful features, such as, security management, performance increase, server and client side verification and validation in the upcoming updates. 
+
+if you've any suggestion please feel free to reach out me at usmanmala356@gmail.com
+"# Employee-Management-System" 
